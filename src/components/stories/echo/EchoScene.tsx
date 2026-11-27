@@ -65,7 +65,10 @@ export default function EchoScene({
           far={2}
           color="#1a1338"
         />
-        <Environment preset="night" />
+        {/* Local copy of drei's "night" preset (dikhololo_night_1k.hdr).
+            Using a bundled file instead of `preset` so the scene never
+            depends on a third-party CDN fetch at runtime. */}
+        <Environment files="/media/echoes/dikhololo_night_1k.hdr" />
       </Suspense>
     </Canvas>
   );

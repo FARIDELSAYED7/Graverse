@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ExternalLink } from "lucide-react";
 import { Logo } from "@/components/brand/Logo";
+import { FooterDedication } from "./FooterDedication";
 import { MotionToggle } from "./MotionToggle";
 import { t, type Locale } from "@/lib/i18n";
 
@@ -137,6 +138,9 @@ export function SiteFooter({ locale = "en" }: { locale?: Locale }) {
           <p>{t(locale, "footer.notNasa")}</p>
           <p>{t(locale, "footer.imagery")}</p>
           <p>{t(locale, "footer.madeFor")}</p>
+        </div>
+        <div className="mt-4 flex justify-center text-xs text-text-muted sm:justify-end">
+          <FooterDedication locale={locale} />
         </div>
       </div>
     </footer>
