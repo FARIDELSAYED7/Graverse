@@ -116,8 +116,14 @@ const en: Dictionary = {
   "footer.dedicationTitle": "For the future astronomer",
   "footer.dedicationBody":
     "To the future astronomer طثنيم — may every star you look at whisper a new question, and may every question lead you to a world no one has seen yet. Stay curious, keep looking up; the universe has been waiting for you. ✨🔭",
-  "footer.dedicationSignature": "With \"love\"",
   "footer.dedicationClose": "Close",
+  "footer.teamThanksLead": "With thanks to",
+  "footer.teamThanksButton": "the whole GRAVERSE team",
+  "footer.teamThanksOpen": "Open the thank-you note for the GRAVERSE team",
+  "footer.teamThanksEyebrow": "A note of thanks",
+  "footer.teamThanksTitle": "Thank you,",
+  "footer.teamThanksBody":
+    "To every mind, hand and late-night idea behind GRAVERSE — thank you for turning curiosity into something we can all explore. This universe is brighter because of you. ✨🚀",
 
   "sections.missionControl.eyebrow": "Status board",
   "sections.missionControl.title": "Mission Control",
@@ -570,8 +576,14 @@ const ar: Dictionary = {
   "footer.dedicationTitle": "إلى عالم الفلك المستقبلي",
   "footer.dedicationBody":
     "إلى عالم الفلك المستقبلي طثنيم — لتهمس لك كل نجمة بسؤال جديد، وليأخذك كل سؤال إلى عالم لم يره أحد بعد. الفضول أجمل ما فيك، والسماء دائماً في انتظارك. ✨🔭",
-  "footer.dedicationSignature": "بكل \"الحب\"",
   "footer.dedicationClose": "إغلاق",
+  "footer.teamThanksLead": "مع الشكر إلى",
+  "footer.teamThanksButton": "فريق GRAVERSE بأكمله",
+  "footer.teamThanksOpen": "افتح رسالة الشكر إلى فريق GRAVERSE",
+  "footer.teamThanksEyebrow": "رسالة شكر",
+  "footer.teamThanksTitle": "شكراً لكم،",
+  "footer.teamThanksBody":
+    "إلى كل عقل ويد وفكرة سهرت خلف GRAVERSE — شكراً لكم على تحويل الفضول إلى شيء نستطيع جميعاً استكشافه. هذا الكون أكثر إشراقاً بفضلكم. ✨🚀",
 
   "sections.missionControl.eyebrow": "لوحة الحالة",
   "sections.missionControl.title": "مركز التحكم",
