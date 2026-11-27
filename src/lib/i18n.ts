@@ -118,7 +118,6 @@ const en: Dictionary = {
     "To the future astronomer طثنيم — may every star you look at whisper a new question, and may every question lead you to a world no one has seen yet. Stay curious, keep looking up; the universe has been waiting for you. ✨🔭",
   "footer.dedicationSignature": "With love, from everyone at GRAVERSE",
   "footer.dedicationClose": "Close",
->>>>>>> Stashed changes
 
   "sections.missionControl.eyebrow": "Status board",
   "sections.missionControl.title": "Mission Control",
@@ -564,9 +563,6 @@ const ar: Dictionary = {
     "GRAVERSE — مشروع في تحدي ناسا لتطبيقات الفضاء. ليس موقعاً رسمياً لناسا.",
   "footer.imagery":
     "الصور: ناسا. تم التحقق من البيانات مقابل سجلات ناسا العامة في 10 نوفمبر 2026.",
-<<<<<<< Updated upstream
-  "footer.madeFor": "Made by Spark for The every astronomer",
-=======
   "footer.madeBy": "صُنع بواسطة ❤️ من أجل",
   "footer.dedicationName": "طثنيم",
   "footer.dedicationOpen": "افتح الإهداء لـ",
@@ -576,7 +572,6 @@ const ar: Dictionary = {
     "إلى عالم الفلك المستقبلي طثنيم — لتهمس لك كل نجمة بسؤال جديد، وليأخذك كل سؤال إلى عالم لم يره أحد بعد. الفضول أجمل ما فيك، والسماء دائماً في انتظارك. ✨🔭",
   "footer.dedicationSignature": "بكل الحب، من فريق GRAVERSE",
   "footer.dedicationClose": "إغلاق",
->>>>>>> Stashed changes
 
   "sections.missionControl.eyebrow": "لوحة الحالة",
   "sections.missionControl.title": "مركز التحكم",
