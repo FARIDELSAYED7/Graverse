@@ -138,7 +138,7 @@ export function SiteFooter({ locale = "en" }: { locale?: Locale }) {
           <p>{t(locale, "footer.notNasa")}</p>
           <p>{t(locale, "footer.imagery")}</p>
         </div>
-        <div className="mt-4 flex justify-center text-xs text-text-muted sm:justify-end">
+        <div className="mt-4 flex justify-center text-xs text-text-muted">
           <FooterDedication locale={locale} />
         </div>
       </div>

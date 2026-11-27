@@ -116,7 +116,7 @@ const en: Dictionary = {
   "footer.dedicationTitle": "For the future astronomer",
   "footer.dedicationBody":
     "To the future astronomer طثنيم — may every star you look at whisper a new question, and may every question lead you to a world no one has seen yet. Stay curious, keep looking up; the universe has been waiting for you. ✨🔭",
-  "footer.dedicationSignature": "With love, from everyone at GRAVERSE",
+  "footer.dedicationSignature": "With \"love\"",
   "footer.dedicationClose": "Close",
 
   "sections.missionControl.eyebrow": "Status board",
@@ -570,7 +570,7 @@ const ar: Dictionary = {
   "footer.dedicationTitle": "إلى عالم الفلك المستقبلي",
   "footer.dedicationBody":
     "إلى عالم الفلك المستقبلي طثنيم — لتهمس لك كل نجمة بسؤال جديد، وليأخذك كل سؤال إلى عالم لم يره أحد بعد. الفضول أجمل ما فيك، والسماء دائماً في انتظارك. ✨🔭",
-  "footer.dedicationSignature": "بكل الحب، من فريق GRAVERSE",
+  "footer.dedicationSignature": "بكل \"الحب\"",
   "footer.dedicationClose": "إغلاق",
 
   "sections.missionControl.eyebrow": "لوحة الحالة",
